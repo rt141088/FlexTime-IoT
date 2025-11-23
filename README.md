@@ -46,7 +46,7 @@ https://wokwi.com/projects/new/esp32
 
 🟧 Repositório GitHub
 
-(você coloca depois que criar)
+https://github.com/rt141088/FlexTime-IoT
 
 🛠️ 4. Tecnologias Utilizadas
 
