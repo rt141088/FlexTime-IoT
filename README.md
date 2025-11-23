@@ -118,14 +118,14 @@ Linha do tempo de eventos do botão
 [ Dashboard Web ]
 
 🖼️ 7. Prints da Solução
+<img width="1599" height="770" alt="image" src="https://github.com/user-attachments/assets/db2d4609-e914-468b-abbb-4091fe7ed48b" />
 
-(coloque aqui as imagens que você já tirou)
 
-Print do Wokwi funcionando
+<img width="1599" height="743" alt="image" src="https://github.com/user-attachments/assets/7dbf4048-01c5-4ad4-983c-337eabd54475" />
 
-Print do Node-RED (flow)
 
-Print da Dashboard
+<img width="1599" height="757" alt="image" src="https://github.com/user-attachments/assets/f573b918-050d-45b2-9619-41332e36d377" />
+
 
 ▶️ 8. Como Executar
 1. Abra o Wokwi
